@@ -1,0 +1,25 @@
+# Environments
+.env
+.venv
+env/
+venv/
+
+# PyCharm / IDE
+.idea/
+.vscode/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Logs and databases
+url_log.csv
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+#api tokens
+token.json
+gmail/gmail_api_client.json

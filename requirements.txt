@@ -1,0 +1,7 @@
+requests
+tldextract
+python-whois
+python-dotenv
+google-genai
+playwright
+rich
